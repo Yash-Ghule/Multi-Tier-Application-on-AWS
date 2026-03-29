@@ -1,4 +1,4 @@
-# 🚀 Multi-Tier Application Deployment & Monitoring on AWS
+# 🚀 Three-Tier Application Deployment & Monitoring on AWS
 
 ## 📌 Overview
 
